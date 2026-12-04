@@ -1,5 +1,8 @@
 # Daily Learning
 ## Morning Planning
+![Cloudy morning](https://octodex.github.com/images/cloud.jpg)
+image too large replaced with
+<img alt="cloudy morning" src="https://octodex.github.com/images/cloud.jpg" width="100" align="right">
 ## Review
 
 This is for unordered, ordered and tasks.  
@@ -36,3 +39,15 @@ Convert an image or video from dark mode to light mode using [ffmpeg] (https://w
 ```bash
 ffmpeg -i input.mp4 -vf "negate, hue=h=180, eq=contrast=1.1:saturation=1.1" output.mp4
 ```
+
+Relative url for image
+![Mona the Octocat](myrepo/original.png)
+
+absolute url for image
+![Mona the Octocat](https://octodex.github.com/images/original.png)
+
+resized
+<img alt="Mona the Octocat" src="https://octodex.github.com/images/original.png"
+width="200" align="right">
+
+
